@@ -70,7 +70,7 @@ composite = 0.5 × z(momentum_20)
 | Sharpe Ratio（rf=2.5%） | **0.64** | -0.08 |
 | 最大回撤（Max Drawdown） | **-29.27%** | -45.60% |
 
-![策略 vs 基准净值曲线](results/strategy_vs_benchmark.png)
+![策略 vs 基准净值曲线](strategy_vs_benchmark.png)
 
 ---
 
